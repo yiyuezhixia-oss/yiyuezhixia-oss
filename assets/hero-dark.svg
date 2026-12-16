@@ -15,7 +15,6 @@
   <rect x="64" y="62" width="74" height="6" rx="3" fill="url(#accent)"/>
   <text x="64" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="750" fill="#f8fafc">Yiyue Zhixia</text>
   <text x="64" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" fill="#c4b5fd">AI Product Builder · Hackathon Prototypes · Full-Stack Systems</text>
-  <text x="64" y="253" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#cbd5e1">从产品定义、交互原型到后端验证，把想法做成可体验的成品。</text>
   <g transform="translate(875 122)">
     <rect width="300" height="130" rx="22" fill="#111827" stroke="#6d28d9" stroke-width="2"/>
     <text x="28" y="46" font-family="Consolas, monospace" font-size="18" fill="#c4b5fd">idea</text>
