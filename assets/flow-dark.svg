@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="210" viewBox="0 0 1280 210" role="img" aria-label="Product loop">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a78bfa"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4c1d95"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="210" rx="26" fill="#0f172a" stroke="#312e81"/>
+  <rect width="1280" height="210" rx="26" fill="url(#dots)" opacity=".6"/>
+  <text x="40" y="41" font-family="Consolas, monospace" font-size="17" fill="#c4b5fd">PRODUCT_LOOP // 05_STAGES</text>
+  <path d="M90 110 H1190" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M90 110 H1190" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-dasharray="18 12" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="0" to="-90" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <g font-family="Consolas, monospace" text-anchor="middle">
+    <g transform="translate(110 110)"><circle r="20" fill="#020617" stroke="#a78bfa" stroke-width="4"/><text y="7" font-size="14" fill="#c4b5fd" font-weight="700">01</text><text y="56" font-size="16" fill="#cbd5e1">DEFINE</text></g>
+    <g transform="translate(380 110)"><circle r="20" fill="#020617" stroke="#c084fc" stroke-width="4"/><text y="7" font-size="14" fill="#e9d5ff" font-weight="700">02</text><text y="56" font-size="16" fill="#cbd5e1">PROTOTYPE</text></g>
+    <g transform="translate(650 110)"><circle r="20" fill="#020617" stroke="#f472b6" stroke-width="4"/><text y="7" font-size="14" fill="#fbcfe8" font-weight="700">03</text><text y="56" font-size="16" fill="#cbd5e1">INTEGRATE</text></g>
+    <g transform="translate(920 110)"><circle r="20" fill="#020617" stroke="#fb923c" stroke-width="4"/><text y="7" font-size="14" fill="#fed7aa" font-weight="700">04</text><text y="56" font-size="16" fill="#cbd5e1">VERIFY</text></g>
+    <g transform="translate(1190 110)"><circle r="20" fill="#f8fafc" stroke="#f8fafc" stroke-width="4"/><text y="7" font-size="14" fill="#0f172a" font-weight="700">05</text><text y="56" font-size="16" fill="#cbd5e1">SHIP</text></g>
+  </g>
+  <circle r="6" fill="#f472b6" filter="url(#glow)"><animateMotion path="M110 110 H1190" dur="6s" repeatCount="indefinite"/></circle>
+  <circle r="4" fill="#a78bfa" filter="url(#glow)"><animateMotion path="M1190 110 H110" dur="9s" repeatCount="indefinite"/></circle>
+</svg>
