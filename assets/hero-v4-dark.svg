@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Yiyue Zhixia profile hero">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#171033"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a78bfa"/><stop offset=".55" stop-color="#f472b6"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0v36" fill="none" stroke="#4c1d95" stroke-opacity=".5"/></pattern>
+    <radialGradient id="orbA"><stop stop-color="#8b5cf6" stop-opacity=".65"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbB"><stop stop-color="#ec4899" stop-opacity=".55"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#a78bfa" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1110" cy="70" r="180" fill="url(#orbA)"><animate attributeName="cy" values="45;110;45" dur="14s" repeatCount="indefinite"/></circle>
+  <circle cx="1160" cy="300" r="130" fill="url(#orbB)"><animate attributeName="cx" values="1080;1210;1080" dur="18s" repeatCount="indefinite"/></circle>
+  <rect x="64" y="58" width="74" height="6" rx="3" fill="url(#accent)"/>
+  <text x="64" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="750" fill="#f8fafc">Yiyue Zhixia</text>
+  <text x="64" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" fill="#c4b5fd">AI Product Builder · Hackathon Prototypes · Full-Stack Systems</text>
+  <g transform="translate(64 232)" font-family="Consolas, monospace" font-size="16">
+    <rect width="112" height="38" rx="19" fill="#111827" stroke="#5b21b6"/><circle cx="22" cy="19" r="5" fill="#a78bfa"/><text x="38" y="25" fill="#c4b5fd">VALUE</text>
+    <rect x="126" width="142" height="38" rx="19" fill="#111827" stroke="#9d174d"/><circle cx="148" cy="19" r="5" fill="#f472b6"/><text x="164" y="25" fill="#fbcfe8">PROTOTYPE</text>
+    <rect x="282" width="122" height="38" rx="19" fill="#111827" stroke="#c2410c"/><circle cx="304" cy="19" r="5" fill="#fb923c"/><text x="320" y="25" fill="#fed7aa">SYSTEM</text>
+    <rect x="418" width="126" height="38" rx="19" fill="#111827" stroke="#15803d"/><circle cx="440" cy="19" r="5" fill="#4ade80"/><text x="456" y="25" fill="#bbf7d0">PROOF</text>
+  </g>
+  <g transform="translate(846 62)" filter="url(#shadow)">
+    <rect width="360" height="236" rx="24" fill="#111827" fill-opacity=".95" stroke="#6d28d9" stroke-width="2"/>
+    <text x="28" y="42" font-family="Consolas, monospace" font-size="17" fill="#c4b5fd">BUILD_STACK // ACTIVE</text>
+    <g transform="translate(28 66)" font-family="Consolas, monospace" font-size="17">
+      <rect width="304" height="42" rx="12" fill="#1e1b4b"/><text x="18" y="27" fill="#c4b5fd">01  PRODUCT DEFINITION</text>
+      <rect y="54" width="304" height="42" rx="12" fill="#4a044e"/><text x="18" y="81" fill="#fbcfe8">02  INTERACTION PROTOTYPE</text>
+      <rect y="108" width="304" height="42" rx="12" fill="#431407"/><text x="18" y="135" fill="#fed7aa">03  BACKEND + INTEGRATION</text>
+    </g>
+    <g transform="translate(28 232)">
+      <rect width="304" height="4" rx="2" fill="url(#accent)">
+        <animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
