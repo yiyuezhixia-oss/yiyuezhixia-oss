@@ -6,8 +6,12 @@
   </defs>
   <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
   <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
-  <circle cx="1080" cy="84" r="150" fill="#8b5cf6" opacity=".2"/>
-  <circle cx="1150" cy="286" r="100" fill="#ec4899" opacity=".16"/>
+  <defs>
+    <radialGradient id="orbA"><stop stop-color="#8b5cf6" stop-opacity=".65"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbB"><stop stop-color="#ec4899" stop-opacity=".55"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="1080" cy="84" r="170" fill="url(#orbA)"><animate attributeName="cy" values="55;115;55" dur="14s" repeatCount="indefinite"/></circle>
+  <circle cx="1150" cy="286" r="120" fill="url(#orbB)"><animate attributeName="cx" values="1090;1210;1090" dur="18s" repeatCount="indefinite"/></circle>
   <rect x="64" y="62" width="74" height="6" rx="3" fill="url(#accent)"/>
   <text x="64" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="750" fill="#f8fafc">Yiyue Zhixia</text>
   <text x="64" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" fill="#c4b5fd">AI Product Builder · Hackathon Prototypes · Full-Stack Systems</text>
