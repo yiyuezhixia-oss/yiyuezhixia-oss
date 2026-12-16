@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Yiyue Zhixia profile hero">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7c3aed"/><stop offset="0.55" stop-color="#ec4899"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0v36" fill="none" stroke="#c7d2fe" stroke-opacity=".45"/></pattern>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+  <defs>
+    <radialGradient id="orbA"><stop stop-color="#a78bfa" stop-opacity=".55"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbB"><stop stop-color="#f472b6" stop-opacity=".48"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="1080" cy="84" r="170" fill="url(#orbA)"><animate attributeName="cy" values="55;115;55" dur="14s" repeatCount="indefinite"/></circle>
+  <circle cx="1150" cy="286" r="120" fill="url(#orbB)"><animate attributeName="cx" values="1090;1210;1090" dur="18s" repeatCount="indefinite"/></circle>
+  <rect x="64" y="62" width="74" height="6" rx="3" fill="url(#accent)"/>
+  <text x="64" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="750" fill="#111827">Yiyue Zhixia</text>
+  <text x="64" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" fill="#4f46e5">AI Product Builder · Hackathon Prototypes · Full-Stack Systems</text>
+  <g transform="translate(875 122)">
+    <rect width="300" height="130" rx="22" fill="#fff" stroke="#ddd6fe" stroke-width="2"/>
+    <text x="28" y="46" font-family="Consolas, monospace" font-size="18" fill="#7c3aed">idea</text>
+    <path d="M88 40h42" stroke="#ec4899" stroke-width="3" stroke-linecap="round"/>
+    <text x="142" y="46" font-family="Consolas, monospace" font-size="18" fill="#db2777">prototype</text>
+    <path d="M68 84h46" stroke="#f97316" stroke-width="3" stroke-linecap="round"/>
+    <text x="126" y="90" font-family="Consolas, monospace" font-size="18" fill="#ea580c">verified</text>
+  </g>
+</svg>
