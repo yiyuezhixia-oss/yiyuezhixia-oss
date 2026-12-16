@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v3-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v3-light.svg" />
-    <img alt="Yiyue Zhixia — AI Product Control Room" src="./assets/hero-v3-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v4-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-v4-light.svg" />
+    <img alt="Yiyue Zhixia — AI Product Control Room" src="./assets/hero-v4-light.svg" width="100%" />
   </picture>
 </div>
 
@@ -14,17 +14,17 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/flow-light.svg" />
-    <img alt="Product loop: define, prototype, integrate, verify, ship" src="./assets/flow-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/flow-v2-light.svg" />
+    <img alt="Product loop: define, prototype, integrate, verify, ship" src="./assets/flow-v2-light.svg" width="100%" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img alt="Core stack: Python TypeScript FastAPI React AI workflows" src="./assets/stack-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-v2-light.svg" />
+    <img alt="Capability matrix: product, frontend, backend, AI workflows" src="./assets/stack-v2-light.svg" width="100%" />
   </picture>
 </div>
 
